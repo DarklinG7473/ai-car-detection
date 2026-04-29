@@ -1,0 +1,6 @@
+path: C:/Users/Асылжан/OneDrive - Autonomous Educational Organization Nazarbayev Intellectual Schools/Рабочий стол/YOLOv8/data
+train: images/train
+val: images/train
+
+names:
+  0: car
